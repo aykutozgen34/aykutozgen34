@@ -21,7 +21,6 @@
 * **🌐 [ozgenmimarlik.com](https://ozgenmimarlik.com):** Özgen Yapı Mimarı kurumsal vitrini, proje portfolyosu ve interaktif 3D mimari sahnesi.
 * **🗺️ [ozgen.co](https://ozgen.co) (MülkSorgu):** TKGM MEGSİS canlı kadastro köprüsü, e-İmar çap entegrasyonu, TUCBS 1/100.000 Çevre Düzeni Planı lejant motoru ve dinamik kentsel dönüşüm fizibilite terminali.
 * **📊 Mühendislik Hesabı Motoru:** Avan proje bağımsız bölüm, sığınak, İstanbul Otopark Yönetmeliği, yağmur suyu deposu ve mahya yükseklik otomasyonu.
-* **🤖 Otonom Ajan Çekirdeği (Hermes / Esmer & Gölge):** Çok sağlayıcılı LLM yedek zinciri, yerel filtresiz modeller (DeepSeek R1 / Qwen Coder), Tor sızıntı korumalı istihbarat ve 7/24 altyapı bekçileri.
 
 ---
 
@@ -30,8 +29,7 @@
 ```text
 Coğrafi Bilgi Sistemleri (GIS) : TKGM MEGSİS WFS/WMS, TUCBS, OpenStreetMap, Leaflet, Shapely
 Mimari & 3D Modelleme         : Autodesk Revit, AutoCAD, 3ds Max, Lumion, Three.js, WebGL
-Yapay Zeka & Ajanlar          : Claude Code, Gemini API, DeepSeek R1, Qwen 2.5 Coder, Ollama
-Altyapı & DevSecOps            : Ubuntu 24.04/26.04 LTS, Docker Swarm/Compose, Traefik, Tailscale WireGuard
+Yazılım & Veri Analitiği      : Python 3.12+, Docker, PostgreSQL / SQLite, Linux
 ```
 
 ---
